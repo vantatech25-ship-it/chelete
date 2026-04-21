@@ -7,7 +7,7 @@ export const VISION_HEADLINE = 'Imagine a world where every man can provide for 
 export const MISSION_STATEMENT =
   'Chelete removes the barriers standing between a South African man and the chance to build a stable livelihood for his family. A little credit, disciplined repayment, and financial coaching — together they go a long way.'
 export const COMPANY_LEGAL =
-  'Chelete Microlending (Pty) Ltd — NCR application number KYOCUBE CP901. All lending is subject to affordability assessment and the National Credit Act (No. 34 of 2005).'
+  'Chelete Microlending (Pty) Ltd — NCR NUMBER KYOCUBE CP901. All lending is subject to affordability assessment and the National Credit Act (No. 34 of 2005).'
 export const FOUNDER_NAME = 'Ngcebo Lindokuhle Zungu'
 export const FOUNDER_ROLE = 'Chief Executive Officer & Director'
 /** Public contact (display and tel: links use international +27 form). */

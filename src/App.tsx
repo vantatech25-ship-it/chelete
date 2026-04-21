@@ -539,7 +539,7 @@ function Footer({ onNav }: { onNav: (p: Page) => void }) {
         </div>
 
         <div>
-          <h4>Contact</h4>
+          <h4>Get in touch</h4>
           <div className="footer-links">
             <span style={{ display: 'block', marginBottom: 8, fontSize: 13, color: 'var(--text-on-dark-muted)' }}>
               {FOUNDER_NAME}
@@ -547,7 +547,7 @@ function Footer({ onNav }: { onNav: (p: Page) => void }) {
               {FOUNDER_ROLE}
             </span>
             <a href={`tel:+27${CONTACT_PHONE_CEO.replace(/\D/g, '').slice(1)}`}>{CONTACT_PHONE_CEO}</a>
-            <a onClick={() => onNav('contact')}>Contact</a>
+            <a onClick={() => onNav('contact')}>Send a message</a>
           </div>
         </div>
       </div>
@@ -619,7 +619,7 @@ function Landing({ onNav }: { onNav: (p: Page) => void }) {
             <HeroArt />
           </div>
 
-          <div className="hero-contact-row" aria-label="Contact">
+          <div className="hero-contact-row" aria-label="Reach our CEO">
             <div className="hero-contact-card">
               <div className="hero-contact-label">{FOUNDER_NAME}</div>
               <div className="hero-contact-label" style={{ fontWeight: 400, opacity: 0.9, marginTop: 4 }}>
@@ -1309,7 +1309,7 @@ function ContactPage() {
     <div>
       <section className="page-hero">
         <div className="wrap">
-          <div className="kicker">Contact</div>
+          <div className="kicker">Enquiries</div>
           <h1 className="h1">Get in touch</h1>
           <p className="lede">
             For enquiries, reach {FOUNDER_NAME} ({FOUNDER_ROLE}) on the number below, or send a message using the form.

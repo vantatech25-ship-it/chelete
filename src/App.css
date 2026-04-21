@@ -978,7 +978,7 @@ blockquote.quote {
 /* ------------------------------------------------------------------ Founder */
 .founder-card {
   display: grid;
-  grid-template-columns: 1fr 280px;
+  grid-template-columns: 1fr min(440px, 46vw);
   gap: 48px;
   align-items: center;
   padding: 32px;
