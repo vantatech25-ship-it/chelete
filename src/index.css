@@ -1,0 +1,196 @@
+/* Chelete Microlending — SEF-inspired editorial design system */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Warm, editorial palette inspired by sef.co.za's earthy, magazine feel */
+  --bg: #ffffff;
+  --bg-soft: #faf6ee;          /* warm cream for soft sections */
+  --bg-elevated: #fdfaf3;      /* subtle elevated surface */
+  --bg-dark: #1f2a26;          /* deep forest-green for footer / dark strips */
+  --bg-dark-soft: #2b3b35;
+
+  --fill: #ece4d2;
+  --stroke: #e6ddc8;
+  --stroke-strong: #d9ceb3;
+
+  --text: #3a3a36;
+  --text-heading: #14110d;
+  --text-muted: #6e6b63;
+  --text-on-dark: #f6f0e1;
+  --text-on-dark-muted: #c7bda8;
+
+  /* Accent: warm terracotta/rust — mirrors SEF's bold action color */
+  --accent: #c1554a;
+  --accent-hover: #a6463c;
+  --accent-dim: rgba(193, 85, 74, 0.12);
+
+  /* Secondary accent: deep forest green — evokes growth, money, stability */
+  --brand-deep: #2d4a2b;
+  --brand-deep-hover: #224022;
+
+  --success: #2f7d32;
+  --warning: #b97b00;
+  --danger: #a83232;
+  --info: #2d4a7c;
+
+  --header-shadow: 0 1px 0 rgba(20, 17, 13, 0.06);
+  --card-shadow: 0 1px 2px rgba(20, 17, 13, 0.04), 0 6px 20px rgba(20, 17, 13, 0.05);
+  --focus-ring: 0 0 0 3px rgba(193, 85, 74, 0.35);
+
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Typography — display font for hero/editorial headings */
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  color: var(--text-heading);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+a {
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+a:hover {
+  border-bottom-color: currentColor;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: 4px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  color: var(--text-heading);
+  background: var(--bg);
+  border: 1px solid var(--stroke-strong);
+  border-radius: 4px;
+  padding: 10px 12px;
+  width: 100%;
+  transition: border-color 0.15s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--accent);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--stroke);
+  vertical-align: top;
+}
+
+th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--bg-soft);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Skip-to-content link (shown on keyboard focus only) */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.skip-link:focus {
+  left: 12px;
+  top: 12px;
+  width: auto;
+  height: auto;
+  padding: 10px 16px;
+  background: var(--brand-deep);
+  color: var(--text-on-dark);
+  border-radius: 4px;
+  border-bottom: none;
+}

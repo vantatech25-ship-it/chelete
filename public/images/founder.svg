@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Founder at desk with Rand symbol">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="1" stop-color="#cfe0ee"/></linearGradient>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4b892"/><stop offset="1" stop-color="#a07854"/></linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a3d59"/><stop offset="1" stop-color="#0d2234"/></linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#room)"/>
+  <!-- desk -->
+  <rect x="0" y="260" width="480" height="100" fill="#8a5a33"/>
+  <rect x="0" y="255" width="480" height="10" fill="#5a3818"/>
+  <!-- laptop -->
+  <g transform="translate(60 210)">
+    <rect width="120" height="70" fill="#2a2f3a"/>
+    <rect x="6" y="6" width="108" height="58" fill="#0d3b66"/>
+    <text x="60" y="42" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#ffd88a">R</text>
+  </g>
+  <!-- coin stack -->
+  <g transform="translate(300 230)">
+    <ellipse cx="40" cy="40" rx="40" ry="10" fill="#8a5f10"/>
+    <ellipse cx="40" cy="32" rx="40" ry="10" fill="#d8a23a"/>
+    <ellipse cx="40" cy="24" rx="40" ry="10" fill="#d8a23a"/>
+    <ellipse cx="40" cy="16" rx="40" ry="10" fill="#d8a23a"/>
+    <text x="40" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#7a4c0a">R</text>
+  </g>
+  <!-- person -->
+  <g transform="translate(190 60)">
+    <circle cx="60" cy="60" r="44" fill="url(#sk)"/>
+    <path d="M20 110 Q20 210 60 210 Q100 210 100 110 Z" fill="url(#suit)"/>
+    <rect x="52" y="130" width="16" height="50" fill="#fff"/>
+  </g>
+  <text x="240" y="335" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#3a5876">Founder · Chelete Microlending</text>
+</svg>
